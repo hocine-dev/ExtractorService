@@ -1,0 +1,29 @@
+# Modèles d'intelligence artificielle
+/models/
+
+# Fichiers de construction Docker
+/docker/
+.dockerignore
+
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+
+# Tests et caches
+.pytest_cache/
+/tests/
+
+# Variables d'environnement
+.env
+.env.*
+
+# Fichiers temporaires et résultats
+/tmp/
+/output/
+*.zip
+*.tar
+
+# Configuration des éditeurs
+.vscode/
+.idea/
